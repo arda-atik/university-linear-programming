@@ -1,4 +1,4 @@
-# University Linear Programming Models (01LIP)
+# University Linear Programming Models (01YLIP)
 
 Python implementations of linear programming (LP) and integer linear programming (ILP) models from the **01LIP** (*Linear Programming*) coursework.
 
